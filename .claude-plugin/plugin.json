@@ -1,0 +1,8 @@
+{
+  "name": "novu",
+  "version": "0.6.1",
+  "description": "Estúdio de edição de vídeo com Claude: corta silêncios, limpa a voz, coloca legendas, zooms e animações nas cores de cada cliente, guarda a ficha de estilo de cada uma e tem painel de aprovação com link para a cliente, com as alterações feitas sozinhas pelo Claude da pessoa.",
+  "author": {
+    "name": "Novu Estratégia Digital"
+  }
+}

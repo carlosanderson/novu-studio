@@ -1,0 +1,7 @@
+{
+  "name": "novu",
+  "owner": {"name": "Novu Estratégia Digital"},
+  "plugins": [
+    {"name": "novu", "source": "./", "description": "Estúdio de edição de vídeo com Claude e painel de aprovação."}
+  ]
+}
